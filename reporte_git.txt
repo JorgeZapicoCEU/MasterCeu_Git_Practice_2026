@@ -1,0 +1,42 @@
+REPORTE DEL EJERCICIO GIT - Magdalena Navarro Sánchez
+
+=====================================================
+FASE 1 - PREPARACIÓN (Clonar el repositorio)
+=====================================================
+Cloné el repositorio compartido desde GitHub usando VS Code
+(Git: Clone) con la URL del profesor. Se descargó el proyecto
+en mi PC y lo abrí directamente en VS Code.
+
+=====================================================
+FASE 2 - TRABAJO INDIVIDUAL (Biografía)
+=====================================================
+Creé la rama feature/bio-magdalena desde main.
+Creé la carpeta bios_alumnos y dentro el archivo magdalena.md
+con una breve descripción sobre mí.
+Hice commit con el mensaje "feat: añado bio de magdalena",
+hice push y abrí una Pull Request en GitHub.
+Resultado: Sin conflictos, merged correctamente.
+
+=====================================================
+FASE 3 - TRABAJO CONCURRENTE (Película favorita)
+=====================================================
+Volví a main SIN hacer git pull (intencionalmente).
+Creé la rama feature/peli-magdalena.
+Edité el archivo data/peliculas_comunes.txt añadiendo
+mi película favorita en la útlima línea.
+Hice commit, push y abrí una Pull Request.
+Resultado: No hubo conflicto porque fui de las primeras
+en subir el archivo. El ejercicio busca que varios alumnos
+modifiquen el mismo archivo para generar conflictos al mergear.
+
+=====================================================
+FASE 4 - TRABAJO COLABORATIVO (Serie favorita)
+=====================================================
+Volví a main y ejecuté git pull origin main para descargar
+todos los cambios de mis compañeros.
+Creé la rama feature/serie-magdalena.
+Creé la carpeta series_alumnos y dentro el archivo
+magdalena.txt con mi serie favorita: Las chicas del cable.
+Hice commit, push y abrí una Pull Request.
+Resultado: Sin conflictos.
+
