@@ -1,0 +1,1 @@
+Me llamo Magdalena Navarro Sánchez y estoy estudiando el Máster Profesional de Business Analytics for Strategic Management. 
